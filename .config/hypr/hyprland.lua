@@ -331,6 +331,8 @@ hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen({ mode = "fullscreen", action = "toggle" }))
 hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(menu))
 hl.bind(mainMod .. " + minus", hl.dsp.exec_cmd("hyprctl reload"))
+-- F13 uses XKB keycode 191; the default layout names its keysym XF86Tools.
+hl.bind("code:191", hl.dsp.global("discord:discord-push-to-talk"))
 hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
 -- hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit"))    -- dwindle only
 
